@@ -4,25 +4,8 @@
 
 //TODO: Отримай колір квадратика по якому було здійснено клік
 
-/*
-  1 Ітерація
-  box = refs.boxes[0];
-  box.addEventListener('click', event => {
-    console.log(event.target);
-  });
-
-  2 Ітерація
-  box = refs.boxes[1];
-  box.addEventListener('click', event => {
-    console.log(event.target);
-  });
-
-  3 Ітерація
-  box = refs.boxes[2];
-  box.addEventListener('click', event => {
-    console.log(event.target);
-  });
-*/
+// TODO: Покроково простежте ітерації: значення елемента, індекс і стан акумулятора (якщо є).
+// Порівняйте роботу з початковим значенням та без нього.
 
 /*
  * Дегегування подій
