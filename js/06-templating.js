@@ -52,3 +52,5 @@
 // ]
 
 // TODO: Реалізуйте приклади за планом вище та перевірте результат.
+
+// TODO: Порівняйте textContent та innerHTML на рядку з тегом span. За масивом pictures побудуйте HTML-картки та вставте їх до галереї. Порівняйте innerHTML й insertAdjacentHTML.
